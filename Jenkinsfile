@@ -24,7 +24,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/your-username/simple-docker-webapp.git'
+                    url: 'https://github.com/Nagendranaga12/simple-docker-webapp.git'
             }
         }
 
