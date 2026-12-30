@@ -11,7 +11,7 @@ pipeline {
         DOCKERHUB_REPO = 'nagendra12i/simple-docker-webapp'
         IMAGE_TAG = "${BUILD_NUMBER}"
         CONTAINER_NAME = 'simple-docker-webapp'
-        APP_PORT = '8080'
+        APP_PORT = '8081'
     }
 
     options {
